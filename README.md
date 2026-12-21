@@ -5,9 +5,27 @@ Ubuntu base for the Nubo Native Platform (NNP). Ships Python 3, Ansible,
 Kubernetes tooling, the NiFi toolkit CLI, database clients, and OpenTelemetry
 SDKs.
 
+## Download
+
+The image is available from two registries.
+
+**Docker Hub**
+
+```bash
+docker pull docker.io/nubonativesolution/pcom-brc-ansible:6.7.0-v1
+docker pull docker.io/nubonativesolution/pcom-brc-ansible:latest
+```
+
+**GitHub Container Registry**
+
+```bash
+docker pull ghcr.io/nnp-platform-components-pcom/pcom-brc-ansible:6.7.0-v1
+docker pull ghcr.io/nnp-platform-components-pcom/pcom-brc-ansible:latest
+```
+
 ## Image
 
-Published to Docker Hub on every push to `main`:
+Published to Docker Hub and GitHub Container Registry on every push to `main`:
 
 ```
 docker.io/nubonativesolution/pcom-brc-ansible:6.7.0-v1
